@@ -1749,6 +1749,20 @@ const tableData = [
         ["#servers"],
       ],
       [
+        "Kestryl",
+        "Networking",
+        {
+          name: ["desktop_windows"],
+          title: ["Windows"],
+        },
+        {
+          name: "GitHub",
+          url: "https://github.com/HacanAle/Kestryl/",
+        },
+        { name: "code", title: "Open Source" },
+        ["#network-monitor"],
+      ],
+      [
         "NetSpeedTray",
         "Networking",
         {
