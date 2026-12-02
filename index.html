@@ -27,22 +27,17 @@ Author: gabeweb(github.con/gabeweb) -->
 
     <script type="text/javascript" src="scripts/lastfm.jquery.js"></script>
     <script type="text/javascript">
-      /*<![CDATA[*/ $(document).ready(function () {
-        $("#lastBox").lastplayed({
-          apikey: "518602081119232574d506e55f6d2892",
-          username: "gabeweb",
-          limit: 5,
-          refresh: 30,
-        });
-        $("#playingInfo").nowplaying({
-          apikey: "518602081119232574d506e55f6d2892",
-          username: "gabeweb",
-          refresh: 60,
-          notplayingtext:
-            '<p class="playing-not"><span style="animation: blink 1s infinite; animation-direction: alternate">No Disc</span>...</p>',
-        });
-      }); /*]]>*/
-    </script>
+/*<![CDATA[*/
+$(document).ready(function () {
+    $("#playingInfo").nowplaying({
+        username: "gabeweb",
+        lbUsername: "gabeweb",
+        refresh: 30,
+        notplayingtext: '<p class="playing-not"><span class="nothing-gradient">See recently played tracks on: <a href="https://last.fm/user/gabeweb" target="_blank">last.fm/user/gabeweb</a></span></p>'
+    });
+});
+/*]]>*/
+</script>
 
     <!-- script for password validation -->
     <script src="scripts/zxcvbn.js"></script>
