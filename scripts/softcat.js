@@ -1909,6 +1909,20 @@ const tableData = [
         ["#file-sharing"],
       ],
       [
+        "ArrowDL",
+        "P2P",
+        {
+          name: ["flutter_dash desktop_mac desktop_windows"],
+          title: ["Linux, macOS, Windows"],
+        },
+        {
+          name: "GitHub",
+          url: "https://github.com/setvisible/ArrowDL/",
+        },
+        { name: "code", title: "Open Source" },
+        ["#file-sharing", "#torrent", "#download-manager"],
+      ],
+      [
         "BiglyBT",
         "P2P",
         {
