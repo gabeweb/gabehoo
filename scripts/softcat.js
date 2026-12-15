@@ -977,7 +977,7 @@ const tableData = [
         ["#file-manager"],
       ],
       [
-        "Audio-Share",
+        "Audio Share Plus",
         "Mobile Phone",
         {
           name: ["flutter_dash desktop_windows android"],
@@ -985,10 +985,10 @@ const tableData = [
         },
         {
           name: "GitHub",
-          url: "https://github.com/mkckr0/audio-share",
+          url: "https://github.com/outusuke/audio-share-plus",
         },
         { name: "code", title: "Open Source" },
-        ["#multimedia"],
+        ["#multimedia", "#audio-sharing"],
       ],
       [
         "AudioRelay",
@@ -1002,7 +1002,7 @@ const tableData = [
           url: "https://audiorelay.net/downloads",
         },
         { name: "monetization_on", title: "Freemium" },
-        ["#multimedia"],
+        ["#multimedia", "#audio-sharing"],
       ],
       [
         "Mousedroid",
@@ -1016,7 +1016,7 @@ const tableData = [
           url: "https://github.com/darusc/Mousedroid/",
         },
         { name: "code", title: "Open Source" },
-        ["#multimedia"],
+        ["#bluetooth"],
       ],
       [
         "scrcpy",
@@ -1669,7 +1669,7 @@ const tableData = [
         "Multimedia",
         {
           name: ["desktop_windows"],
-          title: [Windows"],
+          title: ["winLAME"],
         },
         {
           name: "GitHub",
