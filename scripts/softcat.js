@@ -1463,7 +1463,7 @@ const tableData = [
           name: "Web",
           url: "https://www.mp3tag.de/en/index.html",
         },
-        { name: "code", title: "Open Source" },
+        { name: "monetization_on", title: "Freeware" },
         ["#taggers"],
       ],
       [
@@ -1663,6 +1663,20 @@ const tableData = [
         },
         { name: "monetization_on", title: "Freeware" },
         ["#music-player"],
+      ],
+      [
+        "winLAME",
+        "Multimedia",
+        {
+          name: ["desktop_windows"],
+          title: [Windows"],
+        },
+        {
+          name: "GitHub",
+          url: "https://github.com/vividos/winLAME",
+        },
+        { name: "code", title: "Open Source" },
+        ["#taggers"],
       ],
       [
         "XMPlay",
@@ -2575,6 +2589,22 @@ const tableData = [
         },
         { name: "code", title: "Open Source" },
         ["#2fa-auth"],
+      ],
+      [
+        "Bramble",
+        "Security",
+        {
+          name: [
+            "flutter_dash desktop_mac desktop_windows android phone_iphone",
+          ],
+          title: ["Linux, macOS, Windows, Android, iOS"],
+        },
+        {
+          name: "GitHub",
+          url: "https://github.com/bramble-sh/bramble",
+        },
+        { name: "code", title: "Open Source" },
+        ["#password-manager", "#2fa-auth"],
       ],
       [
         "Emsisoft Emergency Kit",
